@@ -1,6 +1,6 @@
 # Requirement Checklists
 
-**Version 5**
+**Version 6**
 
 _No exact field for your product? Take the closest one (an internal document-generation tool → Web application), add the cross-cutting and technology sections, and name the sections you used in `10-intake.md`._
 
@@ -24,7 +24,8 @@ Each entry is: **trigger → required check/standard → how it is verified.** A
 | Handling of information security at org level | ISO/IEC 27001 controls where in scope | Control mapping, audit evidence |
 | Software with quality-management obligations | ISO 9001 / ISO/IEC 25010 quality attributes | Quality plan, metrics review |
 | Product sold in the EU | CE marking + applicable directives | Declaration of conformity, technical file |
-| Accessibility obligation (public sector / EU) | EN 301 549 / WCAG 2.2 AA | Automated + manual accessibility audit |
+| Product with a human UI (intake I14) | Flows with step ceilings, states per view, primary actions, defaults, WCAG 2.2 AA as `U-` / `NF-` rows (`checklists/ui-ux.md`) | Automated accessibility check in CI, `MT` cases, UX audit (synthesis §14) |
+| Accessibility obligation (public sector / EU) | EN 301 549 / WCAG 2.2 AA (`checklists/ui-ux.md` §5) | Automated + manual accessibility audit |
 | Payment card data | PCI-DSS | Scoping review, ASV scan |
 | US health data | HIPAA | Safeguards review, BAA in place |
 
@@ -39,8 +40,8 @@ Each entry is: **trigger → required check/standard → how it is verified.** A
 | Public-facing web app | Security audit (OWASP Top 10, OWASP ASVS) | Pen test / SAST + DAST report |
 | Any web app | AuthN/AuthZ model, session & secret management | Threat model, auth tests |
 | Any web app | HTTPS/TLS everywhere, security headers (CSP, HSTS) | Header scan, TLS grade |
-| User-facing UI | Usability, responsive UI/UX, i18n/l10n | UX review, cross-device test |
-| Accessibility in scope | WCAG 2.2 AA | axe/Lighthouse + manual audit |
+| User-facing UI | Usability, responsive UI/UX (`checklists/ui-ux.md`), i18n/l10n | UX audit, cross-device test |
+| Accessibility in scope | WCAG 2.2 AA (`checklists/ui-ux.md` §5) | axe/Lighthouse + manual audit |
 | Any web app | Deployment strategy, rollback, blue/green or canary | Deploy runbook, rollback drill |
 | Any web app | Rate limiting, input validation, CSRF/XSS/SQLi defenses | Security tests |
 | Any web app | Observability: logging, metrics, tracing, alerting | Dashboards + alert test |

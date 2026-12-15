@@ -75,7 +75,7 @@ build/
   hooks/               pre-commit guard for development clones (see Release)
   MANIFEST.md          the Concept Document Authoring Manifest v8 — normative process reference
   ATTRIBUTION.md       where the method comes from
-  checklists/          requirements.md (Phase 1, by field of application) · architecture-consistency.md (Phase 6) · losses-hazards.md and ai-threats.md (STPA-light, concept §5 / §9) · error-handling.md (error handling strategy below STPA: responses in concept §5, outside actions in §9, the four steps in §11)
+  checklists/          requirements.md (Phase 1, by field of application) · architecture-consistency.md (Phase 6) · losses-hazards.md and ai-threats.md (STPA-light, concept §5 / §9) · error-handling.md (error handling strategy below STPA: responses in concept §5, outside actions in §9, the four steps in §11) · ui-ux.md (flows, states and accessibility for a human UI: concept §4, tests and UX audit in synthesis and rescue)
   profile/             optional customer-specific constraints (empty = core defaults)
   examples/            fictitious finished results — an intake and a concept document (Example GmbH)
   layouts/             the layout catalogue — one profile per stack (py-lib, py-web, c-cpp, rust, ios, android), a template for others, shared tools (dev CLI, layout checks)

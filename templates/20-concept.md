@@ -52,6 +52,8 @@ _A rule is defined once, in its owning table (requirement, SC, A, E, UCA); every
 
 ## 4. User Interaction Requirements
 
+<!-- With a human UI (intake I14): checklists/ui-ux.md §2–§5 — one row per main flow with its step ceiling as acceptance (entry → main action → completion and feedback), the states per view (loading · empty · error · success; an error state cites its E-<FEAT>-n, never its own reaction), primary actions, defaults; the accessibility level is an NF row in §5. Without a human UI: "not relevant for this feature". -->
+
 | ID | Requirement | Acceptance | Origin | Evidence |
 | --- | --- | --- | --- | --- |
 | U-<FEAT>-1 | <…> | <…> | <…> | <…> |

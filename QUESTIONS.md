@@ -1,6 +1,6 @@
 # build — Every question the skillset asks a human
 
-**Version 11 (build 0.5.0).** One row per question, in the order it is asked. **The IDs are stable identifiers** — `profile/questions.md` (setup skill) refers to them; renumbering is a breaking change. With a brief (contract H2) the Path B rows are extracted from `60-brief.md` and `vcode/` and confirmed in one block, never re-asked; the same holds for a register (Path R, I0R) and a shortlist entry (Path S, I0S). Grilling questions are agenda-driven — the list names the sources of the agenda, not every item, since those depend on the field of application. Three gate questions go to the sponsor.
+**Version 12 (build 0.6.0).** One row per question, in the order it is asked. **The IDs are stable identifiers** — `profile/questions.md` (setup skill) refers to them; renumbering is a breaking change. With a brief (contract H2) the Path B rows are extracted from `60-brief.md` and `vcode/` and confirmed in one block, never re-asked; the same holds for a register (Path R, I0R) and a shortlist entry (Path S, I0S). Grilling questions are agenda-driven — the list names the sources of the agenda, not every item, since those depend on the field of application. Three gate questions go to the sponsor.
 
 ## Director (`build`) — first call only
 
@@ -33,6 +33,7 @@ Later calls: "Good as it is — next, or redo?" after a stage; the gate question
 | I1 | Per open question from the brief (original numbers): … | A | brief "Open questions" (incl. shortlist waivers) | Part 2 agenda |
 | I2 | Per candidate marked partial / not shown: what exactly must it do, and how would we know? | A | brief candidate table | Part 2 |
 | I3 | Per applicable row of `checklists/requirements.md` for the field: does this apply — as a requirement, or deferred with a reason? (cross-cutting standards first, then field, then technology) | A | field of application | Part 2 field-standard concerns |
+| I14 | Human UI: does a person operate screens of the product (web, mobile, desktop, a display) — which users, on which devices, and which two to five main flows? (with a brief: extracted from the click path, slices and design choice and confirmed in the I0 block, not asked) | A, every path | brief Part 1 click path, Part 3 slices and design choice, `cU-` candidates; entry *Stakeholders & needs* | Part 3 User interface; yes → `checklists/ui-ux.md` on the concept's agenda |
 | I4 | Per cross-feature row naming this feature (later features only): how do we interact, what could we break? | A | `00-build.md` cross-feature table, other concepts §0/§9 | Part 2 |
 | I5 | Implication check: if that is true, then … also needs — right? | A | — | Part 2 |
 | I7 | Operation: who operates the product permanently — per role (content / data upkeep, technology / hosting, user support) a name and a time share? | always, every path | R / S: V6 note, read back first (idea only settled a plausible operating model) | Part 2 Operation |

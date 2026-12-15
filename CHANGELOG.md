@@ -1,5 +1,12 @@
 # Changelog — build
 
+## 0.6.0 — 2026-12-15
+**UI/UX for products with a human UI** — flows, states and accessibility become requirements:
+- New checklist `ui-ux.md`: efficiency principles, flows with a step ceiling, states per view (loading, empty, error, success), WCAG 2.2 AA, responsive, UX audit.
+- Intake asks whether a person operates screens of the product (new question I14); with a maquette brief the answer is taken from the demo.
+- The concept writes flows, states and the accessibility level as requirements; an error on screen shows the matching row of the reaction matrix.
+- Synthesis adds an automated accessibility check, manual cases and a UX audit before release; rescue runs the UX audit too.
+
 ## 0.5.1 — 2026-11-24
 **Works without a local copy** — build also runs when it is delivered as skills (a marketplace or an MCP server) or reached only through a repository link:
 - Suite files are named relative to the suite root; with a folder they are read from it, without one through the channel that delivered the skill.

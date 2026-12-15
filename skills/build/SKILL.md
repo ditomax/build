@@ -1,6 +1,6 @@
 ---
 name: build
-version: "0.5"
+version: "0.6"
 description: >
   Director of the build skillset — takes a maquette brief, a requirement register
   or a shortlist entry from idea (or a problem statement) to a shipped product through concept documents that code is synthesized from,

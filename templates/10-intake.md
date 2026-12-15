@@ -191,6 +191,7 @@ _Result of the intake stage. Part 1 is what the prototype, the brief, the regist
 | --- | --- | --- | --- | --- | --- |
 | <scheduler · container / platform · planned restart / patch reboot · library (author prefill) · messaging · inbound · operations> | <cron wrapper · restart policy · HTTP client retry · queue redelivery · webhook retry · failover · restore> | <non-zero exit · crash · timeout · 5xx · no ack> | <whole job · one request · one message> | <…> | <yes | no> |
 
+- **User interface (I14):** <none — reason | users · devices · main flows (two to five, one line each) → `checklists/ui-ux.md` on the concept's agenda>
 - **Riskiest assumption after intake:** <from the brief, updated>
 - **Recommended first vertical slice:** <one sentence — the smallest end-to-end path that proves the core>
 

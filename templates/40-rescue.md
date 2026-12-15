@@ -67,6 +67,14 @@ _MANIFEST Phase 10. A periodic maintenance round against software entropy: find 
 | --- | --- | --- | --- | --- | --- | --- |
 | <1> | <…> | <E-<FEAT>-n | none> | <matrix → code | code → matrix | convention> | <detector missing · other action than the row · bound not counted · counter reset by restart · escalation unreachable · log missing or ephemeral · handler that maps to nothing (code or platform) — ignore test: missing scenario | missing hazard | harmless · silent fallback · catch-all outside the action-boundary helper and entry points · outside action without the helper or invariant checks · handling ≠ the standing row · restart or a repeater repeats the effect · row without source · failure value mistaken for a result · context lost · channel depends on what failed> | <reachable | unwired | unverified — evidence> | <new or changed row (concept redo), then a slice> |
 
+## 1d. UX audit
+
+<!-- checklists/ui-ux.md §7 — only with a human UI (concept §4), otherwise "not relevant for this feature". Findings change behaviour: concept redo, then a synthesis slice — never a refactor here. -->
+
+| # | Where (view · flow) | Finding | Priority | Principle broken | Proposed fix |
+| --- | --- | --- | --- | --- | --- |
+| <1> | <…> | <…> | <high · medium · low> | <…> | <new or changed U row (concept redo), then a slice> |
+
 ## 2. Opportunities
 
 | # | Opportunity | Kind | Expected gain | Risk | Traces to |

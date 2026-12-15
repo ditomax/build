@@ -54,7 +54,7 @@ _Sections 13–16 of the MANIFEST document structure plus the slice log. Written
 
 ### Manual tests
 
-<!-- What cannot or should not be automated: UI on real devices, hardware, look and feel, sponsor acceptance. The cases themselves live in ../manual-tests.md (MT-<FEAT>-n with steps and execution log); list them here with their requirements. -->
+<!-- What cannot or should not be automated: UI on real devices, hardware, look and feel, keyboard and screen-reader pass, step counts the stack cannot test (checklists/ui-ux.md §6), sponsor acceptance. The cases themselves live in ../manual-tests.md (MT-<FEAT>-n with steps and execution log); list them here with their requirements. -->
 
 | Case | Requirement(s) | Why manual |
 | --- | --- | --- |
@@ -114,6 +114,14 @@ _Sections 13–16 of the MANIFEST document structure plus the slice log. Written
 <!-- Kind "error": one row per E row of concept §11 — IMPLEMENTED only when detector, action, bound with escalation and log are in the code and the row's test passes, the escalation included. -->
 
 <!-- Kind "constraint": one row per SC — IMPLEMENTED only when the SC (or what carries it out: E rows, requirements) is in the code and its test passes. An SC left PARTIAL or MISSING is accepted only as a residual risk with name and date below. -->
+
+### UX audit
+
+<!-- checklists/ui-ux.md §7 — only with a human UI (concept §4), otherwise "not relevant for this feature". Walk every main flow and view of the running product. high = a main flow cannot be finished or a WCAG AA criterion fails (blocks the release point); medium = step ceiling exceeded or a state missing. -->
+
+| # | Where (view · flow) | Finding | Priority | Principle broken | Fix |
+| --- | --- | --- | --- | --- | --- |
+| <1> | <…> | <…> | <high · medium · low> | <…> | <U-<FEAT>-n | concept redo> |
 
 ### Tooling register check
 
